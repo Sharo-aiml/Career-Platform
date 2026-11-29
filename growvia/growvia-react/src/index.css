@@ -1,0 +1,47 @@
+@import "tailwindcss";
+@import "./styles/design-tokens.css";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-navy-950: #060f21;
+  --color-navy-900: #09152b;
+  --color-navy-800: #0f2142;
+  --color-navy-700: #183260;
+  --color-navy-600: #24457f;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--gv-surface-canvas);
+    color: var(--gv-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+.gv-card-shadow {
+  box-shadow: var(--gv-shadow-card);
+}
+
+.gv-card-interactive {
+  box-shadow: var(--gv-shadow-card);
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+}
+
+.gv-card-interactive:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--gv-shadow-card-hover);
+}

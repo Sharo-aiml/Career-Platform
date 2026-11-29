@@ -1,0 +1,30 @@
+/* Growvia Design Tokens
+ * Palette: Deep Navy (#09152B), Crisp White (#FFFFFF), Subtle Teal (#0D9488)
+ */
+:root {
+  --gv-navy-950: #060f21;
+  --gv-navy-900: #09152b;
+  --gv-navy-800: #0f2142;
+  --gv-navy-700: #183260;
+
+  --gv-teal-700: #0f766e;
+  --gv-teal-600: #0d9488;
+  --gv-teal-500: #14b8a6;
+  --gv-teal-100: #ccfbf1;
+  --gv-teal-50: #f0fdfa;
+
+  --gv-surface-canvas: #f8fafc;
+  --gv-surface-card: #ffffff;
+  --gv-surface-subtle: #f1f5f9;
+  --gv-border-subtle: #e2e8f0;
+  --gv-border-strong: #cbd5e1;
+
+  --gv-text-primary: #0f172a;
+  --gv-text-secondary: #475569;
+  --gv-text-muted: #64748b;
+
+  --gv-radius-card: 0.875rem;
+  --gv-radius-control: 0.625rem;
+  --gv-shadow-card: 0 1px 2px rgba(9, 21, 43, 0.05), 0 4px 12px rgba(9, 21, 43, 0.04);
+  --gv-shadow-card-hover: 0 6px 20px rgba(9, 21, 43, 0.08), 0 2px 6px rgba(13, 148, 136, 0.06);
+}
